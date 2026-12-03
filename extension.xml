@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="xrowaws">
+    <metadata>
+        <name>xrowaws</name>
+        <version>0.0.0.1</version>
+        <status>community</status>
+        <copyright>Copyright (C) xrowgmbh; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/xrowaws</info_url>
+    </metadata>
+</extension>
